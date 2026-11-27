@@ -1,6 +1,6 @@
 # Roadmap: abrir albumshelf a cualquiera
 
-Spotify limita las apps en Development Mode a 5 usuarios, cargados a mano, y exige que el dueño de la app tenga Premium. La cuota extendida solo está abierta a organizaciones con 250.000 usuarios activos por mes, así que no es una opción. Ver la sección "Publicar" del [README](../README.md#publicar).
+Spotify limita las apps en Development Mode a 5 usuarios, cargados a mano, y exige que el dueño de la app tenga Premium. La cuota extendida solo está abierta a organizaciones con 250.000 usuarios activos por mes, así que no es una opción. Ver [DEPLOY.md](DEPLOY.md#spotify-quién-puede-entrar).
 
 Para que cualquiera pueda usar albumshelf hay dos piezas que se complementan:
 
@@ -86,3 +86,15 @@ Código: `lib/spotify/clientId.ts` (`getClientId`, validación), `lib/spotify/pe
 
 - Prerender de la home con la demo: hoy se prerenderiza sin datos, porque el JSON se carga después del montaje. Para tener las portadas en el HTML habría que pasar el JSON al render del SSG y verificar que `AlbumGrid` no toque `window` en el render.
 - Top "del momento": descartado por ahora (las playlists editoriales ya no se leen por API).
+
+---
+
+## Después de la v1
+
+Esta primera versión es un experimento y queda así. Lo que podría seguir, si se retoma:
+
+- **El header en `/albums` con el celular de costado y sin sesión**: con los filtros visibles no entra en ~750px, y el botón "Log in with Spotify" queda cortado.
+- **Singles guardados como canción**: mostrarlos junto a los álbumes. Implica recorrer también las canciones guardadas (`/me/tracks`, de a 50) y combinar dos listas ordenadas por fecha, por eso quedó afuera (ver [FEATURES.md](FEATURES.md#limitaciones-conocidas)).
+- **Prerender de la home con la demo** (ver "Pendiente" en la sección 2).
+- **Una página 404**: hoy una ruta desconocida muestra el layout vacío.
+- **React Router 7**, cuando vite-react-ssg lo soporte, para cerrar el aviso de `npm audit`.
