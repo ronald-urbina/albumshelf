@@ -1,0 +1,58 @@
+# The demo library: what visitors without a session flip through.
+# One album per line, in the order the coverflow shows them (first = first
+# cover). Either "Artist — Album" (looked up with Spotify's search) or a
+# Spotify album URL / URI / ID, to pin an exact edition.
+# Then run: npm run demo:build
+#
+# 50 albums of 2025, ranked #1 to #50 (the source list counted down from
+# #50). Not presented as any publication's chart in the app.
+Bad Bunny — Debí Tirar Más Fotos
+Rosalía — LUX
+Lady Gaga — Mayhem
+Clipse — Let God Sort Em Out
+Olivia Dean — The Art of Loving
+Sabrina Carpenter — Man’s Best Friend
+PinkPantheress — Fancy That
+Tyler, The Creator — Don’t Tap the Glass
+Taylor Swift — The Life of a Showgirl
+Turnstile — Never Enough
+Addison Rae — Addison
+Lily Allen — West End Girl
+Justin Bieber — Swag
+Lorde — Virgin
+Playboi Carti — Music
+Geese — Getting Killed
+Dijon — Baby
+Lola Young — I’m Only F–king Myself
+Cardi B — Am I the Drama?
+Giveon — Beloved
+Jim Legxacy — Black British Music
+Tame Impala — Deadbeat
+Ca7riel & Paco Amoroso — Papota
+Blood Orange — Essex Honey
+Various Artists — KPop Demon Hunters Soundtrack
+Tyler Childers — Snipe Hunter
+FKA twigs — Eusexua
+Sam Fender — People Watching
+Florence + The Machine — Everybody Scream
+Sombr — I Barely Know Her
+Kali Uchis — Sincerely,
+Summer Walker — Finally Over It
+HAIM — I Quit
+Deftones — Private Music
+Margo Price — Hard Headed Woman
+Hayley Williams — Ego Death at a Bachelorette Party
+Kaytranada — Ain’t No Damn Way!
+Mac Miller — Balloonerism
+Morgan Wallen — I’m the Problem
+Ryan Castro — Sendé
+Oklou — Choke Enough
+Larry June, 2 Chainz & The Alchemist — Life Is Beautiful
+Jessie Reyez — Paid in Memories
+Brandi Carlile — Returning to Myself
+f5ve — Sequence 01
+Myd — Mydnight
+Zach Top — Ain’t in It for My Health
+Amaarae — Black Star
+Panda Bear — Sinister Grift
+Eric Church — Evangeline vs. The Machine

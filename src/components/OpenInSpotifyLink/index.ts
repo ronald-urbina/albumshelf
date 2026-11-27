@@ -1,0 +1,1 @@
+export { OpenInSpotifyLink } from './OpenInSpotifyLink'

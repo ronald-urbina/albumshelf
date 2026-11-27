@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>albumshelf — meet your collection again</title>
+    <meta name="description" content="Your saved Spotify albums on a shelf you can flip through, cover by cover." />
+    <!-- Installable as an app (PWA): manifest, icons and the colors the
+         system uses for the status bar and the launch screen. -->
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="theme-color" content="#000000" />
+    <!-- iOS home-screen app: full screen without Safari's bars. "black"
+         keeps the content below the status bar, so no safe-area padding
+         is needed at the top. -->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-mobile-web-app-title" content="albumshelf" />
+    <!-- Paints the app's dark background before any CSS arrives. Pages
+         that aren't prerendered (/albums/:id, served from spa.html) and
+         the dev server have no styles until the JS runs; without this
+         they flashed white first. Same color as theme.color.background
+         and the manifest's background_color. -->
+    <meta name="color-scheme" content="dark" />
+    <style>
+      html,
+      body {
+        background: #0a0a0a;
+        color: #ffffff;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
