@@ -20,7 +20,7 @@ This is a UI and Spotify-integration exercise, released as a first version: an e
 - Lint passes with expected `react(only-export-components)` warnings in the contexts and `AlbumTypeFilter`, which export a provider next to its hook. Don't "fix" them by splitting files unless asked.
 - Playwright MCP writes screenshots and logs to `.playwright-mcp/`. Oxlint also scans that folder, so a stray `.js` file there can add a lint warning. Treat it as scratch output, not source.
 - `npm run dev:ssr` (`vite-react-ssg dev`) prerenders in dev, to test the SSG render. After adding or removing styled components, its SSR serves stale modules and the hydration fails (different `sc-` class names), which breaks the page. That's why it isn't the default `dev`. Use it only to check SSR, and restart it after those changes.
-- The project is not a git repository yet, so there is no diff to review or revert. Be careful with destructive edits. It's MIT-licensed (`LICENSE`), and `package.json` declares `engines.node` (Vite 8 needs Node 20.19+ or 22.12+).
+- It's a git repo (`main`, remote `origin` = github.com/ronald-urbina/albumshelf). Commit and push only when the user asks. It's MIT-licensed (`LICENSE`), and `package.json` declares `engines.node` (Vite 8 needs Node 20.19+ or 22.12+).
 
 ## Architecture
 
@@ -64,7 +64,7 @@ This is a UI and Spotify-integration exercise, released as a first version: an e
   - `/privacy` names Firebase Hosting. Update it if the host changes.
   - The Firebase project is `albumshelf-app`, the `default` alias in `.firebaserc`, so `npm run deploy` works from any clone. Deploy only when the user asks: it's outward-facing. After a deploy, check that the live `app-*.js` matches `dist/`.
   - `npm audit` still flags React Router 6 (an open redirect). The fix needs React Router 7, which vite-react-ssg doesn't support yet. It isn't exploitable here, because navigation only targets the app's own routes, so leave it. Don't `npm audit fix --force`.
-  - Not created yet: the GitHub repo (the folder isn't a git repo). `GITHUB_URL` in `src/config/site.ts` stays empty until the repo is public.
+  - The code is public at https://github.com/ronald-urbina/albumshelf (`GITHUB_URL` in `src/config/site.ts`, linked from the credits and `/connect`).
 - **Album page on sideways phones**: `HeroColumn` becomes `display: contents`, so the cover (`HeroFrame`) and the details (`HeroDetails`) are placed straight in `TwoColumnLayout`'s grid. The cover spans both rows on the left and is `position: sticky`, and the details sit above the tracks on the right. A sticky column holding cover plus details would push the details off a 340px-tall screen. Desktop keeps the whole column sticky, and portrait scrolls normally.
 - **Header back button**: a page calls `useRegisterHeaderBack(handler)` (`context/HeaderBackContext.tsx`), and the header shows `BackButton` before the logo while that page is mounted. The album page and `/connect` use it. On `/connect` the header leaves out the die and its own Connect link.
 

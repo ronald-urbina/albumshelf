@@ -2,7 +2,7 @@
 
 Tus álbumes guardados de Spotify, en un estante que recorrés portada por portada ("Meet your collection again"). Antes se llamaba albumwall. Iniciás sesión con tu cuenta de Spotify, recorrés tu biblioteca como un coverflow, abrís un álbum para ver sus temas y lo reproducís desde el navegador o en otro dispositivo de Spotify.
 
-**Estado:** primera versión. Es un experimento, no un producto. Está publicada en **https://albumshelf-app.web.app** (Firebase Hosting). Sin sesión se ve la demo, y con sesión hace falta Spotify Premium y una app propia de Spotify (ver [Publicar](#publicar)).
+**Estado:** primera versión. Es un experimento, no un producto. Está publicada en **https://albumshelf-app.web.app** (Firebase Hosting), y el código está en **https://github.com/ronald-urbina/albumshelf**. Sin sesión se ve la demo, y con sesión hace falta Spotify Premium y una app propia de Spotify (ver [Publicar](#publicar)).
 
 ## Por qué existe
 
@@ -190,7 +190,6 @@ Para que cualquiera pueda usarlo, el plan de [docs/ROADMAP.md](docs/ROADMAP.md) 
 
 Esta primera versión queda así. Lo que podría seguir, si se retoma:
 
-- **El repo de GitHub**: el proyecto todavía no es un repo git. Cuando sea público, cargar `GITHUB_URL` en `src/config/site.ts`, y aparece el link al código en los créditos y en el bloque "Why this is safe" de `/connect`.
 - **El header en `/albums` con el celular de costado y sin sesión**: con los filtros visibles no entra en ~750px, y el botón "Log in with Spotify" queda cortado.
 - **Singles guardados como canción**: mostrarlos junto a los álbumes (ver [Limitaciones](#limitaciones-conocidas)).
 - **Prerender de la home con la demo**, para que las portadas lleguen en el HTML (ver [docs/ROADMAP.md](docs/ROADMAP.md#pendiente)).
